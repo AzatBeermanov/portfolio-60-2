@@ -198,6 +198,9 @@ section:nth-child(6){
 .white {
     color: white;
     padding: 100px 0;
+    @media (max-width: 1270px) {
+        width: 90%;
+    }
    
 }
 
@@ -347,7 +350,7 @@ section:nth-child(6){
     }
 }
 
-.email,
+
 .phone {
     font-size: 18px;
     font-weight: 600;
@@ -356,29 +359,40 @@ section:nth-child(6){
 .email {
     margin-bottom: 12px;
 }
+form{
+    width: 100%;
+}
 .form{
     display: flex;
     flex-direction: column;
     gap: 10px;
     width: 100%;
+   
 }
 input{
- width: 70%;
+ width: 75%;
   height: 57px;
  border: solid 1px black;
   border-radius: 12px;
  padding-left: 10px;
+ @media (max-width: 1270px) {
+    width: 100%;    
+ }
 }
 textarea{
-    width: 70%;
+    width: 75%;
  height: 200px;
  border: solid 1px black;
   border-radius: 12px;
   padding: 10px 0px 0px 10px;
+  @media (max-width: 1270px) {
+    width: 100%;
+    
+  }
 }
 .form-wrapper{
     display: flex;
-    width: 70%;
+    width: 75%;
     height: 64px;
     gap: 20px;
     
@@ -387,8 +401,9 @@ textarea{
         flex-direction: row;
          border: solid 1px black;
          border-radius: 12px;
-         background-color: #363636;
-         color: #FFF;
+         @media (max-width: 1270px) {
+            width: 55%;
+         }
     }
     i{
         width: 75px;
@@ -399,4 +414,12 @@ textarea{
         border: solid 1px black;
          border-radius: 12px;
     }
+    @media (max-width: 1270px) {
+        width: 100%;
+         justify-content: space-between;
+    }
+}
+.form-wrapper :hover{
+    background-color: #000;
+    color: white;
 }
